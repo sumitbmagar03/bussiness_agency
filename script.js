@@ -7,3 +7,37 @@ menu.addEventListener('click', () => {
     menu.classList.toggle('change')
 })
 // End of Nav bar
+
+// section02
+
+const video = document.querySelector('.video')
+const btn = document.querySelector('.buttons i')
+const bar = document.querySelector('.video-bar')
+
+const playPayse = () => {
+    if (video.paused) {
+        video.play()
+        btn.className = "far fa-pause-circle"
+        video.style.opacity = "0.7"
+    } else {
+        video.pause()
+        btn.className = "far fa-play-circle"
+        video.style.opacity = "0.3"
+
+    }
+}
+
+btn.addEventListener('click', () => {
+    playPayse()
+})
+
+video.addEventListener('timeupdate', () => {
+    const barWidth = video.currentTime / video.duration
+    bar.style.width = `${barWidth * 100}%`
+    if (video.ended) {
+        btn.className = "far fa-play-circle"
+        video.style.opacity = "0.3"
+    }
+})
+
+// End of section 2 ----
