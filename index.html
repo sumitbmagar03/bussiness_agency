@@ -13,6 +13,12 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
+    <!-- swipper css link -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <!-- google font -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -61,7 +67,7 @@
       <section class="section-2">
         <h1 class="section-heading">About US</h1>
         <div class="section-heading-line"></div>
-        <div class="video-wrapper">
+        <div class="video-wrapper ">
           <video class="video" src="images/about-us-video.mp4"></video>
           <div class="controls">
             <div class="video-bar-wrapper">
@@ -89,7 +95,8 @@
       <section class="section-3">
         <h1 class="section-heading">Pricing</h1>
         <div class="section-heading-line"></div>
-        <div class="pricing-cards-wrapper">
+        <div class="swiper-continer" >
+        <div class="pricing-cards-wrapper swiper-wrapper">
           <div class="pricing-card">
             <div class="price-card-front">
               <h1 class="pricing-card-heading heading-free">FREE</h1>
@@ -118,7 +125,7 @@
               </ul>
               <button class="pricing-card-btn btn-free">Choose Plane</button>
             </div>
-            <div class="prcing-card-back back-free">
+            <div class="pricing-card-back back-free">
               <a href="#">Order Now</a>
             </div>
           </div>
@@ -150,7 +157,7 @@
               </ul>
               <button class="pricing-card-btn btn-basic">Choose Plane</button>
             </div>
-            <div class="prcing-card-back back-basic">
+            <div class="pricing-card-back back-basic">
               <a href="#">Order Now</a>
             </div>
           </div>
@@ -220,14 +227,17 @@
               </ul>
               <button class="pricing-card-btn btn-premium">Choose Plane</button>
             </div>
-            <div class="prcing-card-back back-premium">
+            <div class="pricing-card-back back-premium">
               <a href="#">Order Now</a>
             </div>
           </div>
         </div>
+      </div>
+    </div>
       </section>
       <!-- End of sectin-3 -->
     </div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
     <script src="script.js"></script>
   </body>
 </html>
